@@ -30,8 +30,8 @@ This project demonstrates an end-to-end machine learning workflow including:
 The dataset contains computed features from digitized images of fine needle aspirates of breast masses.
 
 This dataset satisfies assignment requirements:
-- Minimum 12 features ✅
-- Minimum 500 instances ✅
+- Minimum 12 features
+- Minimum 500 instances
 
 ---
 

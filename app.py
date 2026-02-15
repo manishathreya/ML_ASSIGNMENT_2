@@ -31,7 +31,7 @@ from sklearn.metrics import (
 # -----------------------------
 st.set_page_config(page_title="ML Assignment 2 - Classification", layout="wide")
 
-st.title("🧠 Machine Learning Classification Dashboard")
+st.title("Machine Learning Classification Dashboard")
 st.markdown("Breast Cancer Prediction using Multiple ML Models")
 
 # -----------------------------
@@ -53,7 +53,7 @@ X_test_scaled = scaler.transform(X_test)
 # -----------------------------
 # Model Selection
 # -----------------------------
-st.sidebar.header("⚙ Model Selection")
+st.sidebar.header("Model Selection")
 
 model_name = st.sidebar.selectbox(
     "Choose a Model",
@@ -118,7 +118,7 @@ recall = recall_score(y_test, y_pred)
 f1 = f1_score(y_test, y_pred)
 mcc = matthews_corrcoef(y_test, y_pred)
 
-st.subheader("📊 Evaluation Metrics")
+st.subheader("Evaluation Metrics")
 
 metrics_df = pd.DataFrame(
     {
