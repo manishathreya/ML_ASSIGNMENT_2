@@ -152,7 +152,7 @@ ax.set_title(f"Confusion Matrix - {model_name}")
 st.pyplot(fig)
 
 # -----------------------------
-# CSV Upload Option (Required)
+# CSV Upload Option
 # -----------------------------
 st.subheader("📂 Upload Test Dataset (CSV)")
 

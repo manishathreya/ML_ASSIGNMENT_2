@@ -73,7 +73,6 @@ For each model, the following evaluation metrics were calculated:
 | XGBoost             | 0.956140 | 0.990829| 0.958333  | 0.971831| 0.965035 | 0.906379|
 
 
-> NOTE: Replace "XX" with actual values obtained from your notebook output.
 
 ---
 
